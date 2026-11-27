@@ -1,16 +1,38 @@
-## Hi there 👋
+# Hi, I'm Garv Wadhwa 👋
 
-<!--
-**GarvWadhwa1/GarvWadhwa1** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Aspiring Data Analyst** | Learning and building projects with SQL, Python, Excel and Power BI.
 
-Here are some ideas to get you started:
+I enjoy turning raw data into clear answers, and I'm building a portfolio of end-to-end analytics projects.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 🧰 Skills I'm building
+| Area | Tools |
+|---|---|
+| Querying | SQL (MySQL) |
+| Analysis | Python (pandas, NumPy), Excel |
+| Visualization | Power BI, matplotlib, seaborn |
+| Workflow | Git, GitHub, Jupyter |
+
+---
+
+## ⭐ Featured Project
+### [Superstore Retail Sales & Profitability Analysis](https://github.com/GarvWadhwa1/Superstore-retail-analysis)
+**Question:** Why did sales grow 77% in 2020 while profit grew only 14%?
+
+**What I found**
+- Profit margin fell from **14.5% to 9.3%**
+- **Office Supplies** lost the most margin, and the **South** region dropped from about 20% to 5%
+- **1,098** order lines lost money (about **$91.7K**)
+- Found **14 rows** where profit was higher than sales, and checked that the decline still held without them
+
+**Built with:** Excel · MySQL · Python · Power BI
+
+---
+
+## 🌱 Currently
+- Learning advanced SQL and Python
+- Adding more end-to-end projects
+
+## 📫 Let's connect
+[LinkedIn](https://www.linkedin.com/in/garv-wadhwa-data-analyst)
